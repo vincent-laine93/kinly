@@ -15,8 +15,8 @@ Règle pour chaque fonctionnalité de la phase 3 : d'abord l'API avec ses tests,
 ## Phase 0 : outils et dépôt Git
 
 - [x] 1\. Installer ou vérifier les outils sur le Mac : JDK (une version LTS), Maven, IntelliJ, Git, Docker Desktop, et un outil pour tester l'API (Postman ou Bruno). À toi de choisir la version du JDK et de justifier pourquoi.
-- [ ] 2\. Créer le dépôt sur GitHub avec un README minimal et un `.gitignore` Java/Maven/IntelliJ, puis le cloner dans `Projet Perso/Java`.
-- [ ] 3\. Mettre le cahier des charges et la feuille de route dans un dossier `docs/` du dépôt.
+- [x] 2\. Créer le dépôt sur GitHub avec un README minimal et un `.gitignore` Java/Maven/IntelliJ, puis le cloner dans `Projet Perso/Java`.
+- [x] 3\. Mettre le cahier des charges et la feuille de route dans un dossier `docs/` du dépôt.
 - [ ] 4\. Fixer tes règles Git : `main` toujours stable, une branche par fonctionnalité (`feature/inscription`), des messages de commit clairs.
 
 ## Phase 1 : conception
