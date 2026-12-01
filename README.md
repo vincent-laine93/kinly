@@ -55,6 +55,18 @@ Depuis la racine du dépôt :
 ./mvnw test
 ```
 
+## Méthode de travail
+
+Le projet suit un fonctionnement d'équipe en entreprise :
+
+- une issue GitHub par tâche, suivie dans un tableau *GitHub Projects* ;
+- une branche par tâche (`feature/17-inscription`, `fix/42-...`) et jamais de commit direct sur `main` ;
+- des Pull Requests relues et testées avant chaque fusion ;
+- des messages de commit au format [Conventional Commits](https://www.conventionalcommits.org/fr/) ;
+- des versions numérotées selon le [versionnage sémantique](https://semver.org/lang/fr/).
+
+Le détail est dans [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Documentation
 
 - [Cahier des charges](docs/Cahier%20des%20charges%20-%20Appli%20de%20gestion%20de%20foyer%20(V1).md)
