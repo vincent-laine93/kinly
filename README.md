@@ -55,17 +55,50 @@ Depuis la racine du dépôt :
 ./mvnw test
 ```
 
-## Méthode de travail
+## Gestion de projet
 
-Le projet suit un fonctionnement d'équipe en entreprise :
+Le projet est mené comme en entreprise, même s'il est développé par une seule personne.
 
-- une issue GitHub par tâche, suivie dans un tableau *GitHub Projects* ;
-- une branche par tâche (`feature/17-inscription`, `fix/42-...`) et jamais de commit direct sur `main` ;
-- des Pull Requests relues et testées avant chaque fusion ;
+### Méthode : Kanban, par phases
+
+Le travail est découpé en cinq phases, chacune représentée par un jalon (*milestone*) GitHub avec une date cible :
+
+| Phase | Contenu |
+| --- | --- |
+| 0. Outils et dépôt | Environnement, dépôt, règles Git, suivi de projet |
+| 1. Conception | Cas d'utilisation, diagramme de classes, choix de la base, modèle de données, contrat d'API, maquettes |
+| 2. Mise en place technique | Squelette qui démarre, se teste et communique de bout en bout |
+| 3. Fonctionnalités | Une fonctionnalité à la fois : API, tests, écran JavaFX |
+| 4. Finition et V1 | Interface, gestion des erreurs, couverture de tests, release `v1.0.0` |
+
+Chaque tâche est une **issue** avec un objectif et des **critères d'acceptation** (ce qui doit être vrai pour qu'elle soit terminée). Les issues sont suivies dans un tableau **GitHub Projects** en Kanban : `À faire` → `En cours` → `En revue` → `Terminé`. Les issues d'une phase sont créées au démarrage de cette phase, comme un backlog que l'on affine au fur et à mesure.
+
+👉 [Tableau de suivi du projet](https://github.com/users/vincent-laine93/projects/2) · [Jalons](https://github.com/vincent-laine93/kinly/milestones)
+
+### Cycle d'une tâche : GitHub Flow
+
+```
+Issue  →  branche  →  commits  →  Pull Request  →  relecture + tests  →  squash merge dans main
+```
+
+- une branche par issue, nommée `type/numero-description` (`feature/17-inscription`, `docs/2-suivi-de-projet`) ;
+- jamais de commit direct sur `main`, qui est protégée et reste toujours stable ;
+- des Pull Requests relues et testées avant chaque fusion, qui ferment leur issue (`Closes #17`) ;
 - des messages de commit au format [Conventional Commits](https://www.conventionalcommits.org/fr/) ;
 - des versions numérotées selon le [versionnage sémantique](https://semver.org/lang/fr/).
 
-Le détail est dans [CONTRIBUTING.md](CONTRIBUTING.md).
+### Outils
+
+| Besoin | Outil |
+| --- | --- |
+| Code source et versions | Git, GitHub |
+| Suivi des tâches | GitHub Issues, Milestones, GitHub Projects (Kanban) |
+| Gestion du dépôt en ligne de commande | GitHub CLI (`gh`) |
+| Conception | PlantUML (UML), maquettes |
+| Développement | IntelliJ IDEA, Scene Builder |
+| Tests de l'API | Bruno |
+
+Le détail des règles est dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Documentation
 
