@@ -140,5 +140,5 @@ Ces éléments ne sont volontairement pas développés en V1. Les onglets Calend
 - [ ] Code utilisateur : quel format (longueur, chiffres et lettres) et qui le génère (l'application ou la base) ? Comment garantir qu'il reste unique ?
 - [ ] Après un refus, peut-on réinviter la même personne ?
 - [ ] Un membre exclu ou parti peut-il être réinvité ?
-- [ ] Que deviennent les rappels d'un membre qui quitte le foyer : supprimés ou conservés ?
+- [x] Que deviennent les rappels d'un membre qui quitte le foyer : supprimés ou conservés ? → Réglé : conservés (voir docs/conception/modele-de-donnees.md).
 - [x] Comment représenter utilisateur, enfant et animal sans bloquer le cas d'un enfant qui crée un compte plus tard ? (à traiter à l'étape 2, modélisation) → Réglé : une Personne possède 0 ou 1 Compte (voir docs/conception/diagramme-de-classes.md).

@@ -1,0 +1,81 @@
+@startuml modele-de-donnees
+!pragma layout smetana
+title Kinly V1 : modèle logique des données (PostgreSQL)
+hide circle
+skinparam shadowing false
+skinparam class {
+  BackgroundColor #F4F6FB
+  BorderColor #4A5A8A
+}
+
+entity personne {
+  * id : BIGINT <<PK>>
+  --
+  * prenom : VARCHAR(50)
+  nom : VARCHAR(50)
+  date_naissance : DATE
+  * type : VARCHAR(10) <<CHECK>>
+}
+
+entity compte {
+  * id : BIGINT <<PK>>
+  --
+  * personne_id : BIGINT <<FK, UNIQUE>>
+  * email : VARCHAR(255) <<UNIQUE lower()>>
+  * mot_de_passe_hache : VARCHAR(100)
+  * code_utilisateur : VARCHAR(12) <<UNIQUE>>
+  * date_creation : TIMESTAMPTZ
+}
+
+entity foyer {
+  * id : BIGINT <<PK>>
+  --
+  * nom : VARCHAR(100)
+  * date_creation : TIMESTAMPTZ
+}
+
+entity appartenance {
+  * id : BIGINT <<PK>>
+  --
+  * personne_id : BIGINT <<FK>>
+  * foyer_id : BIGINT <<FK>>
+  role : VARCHAR(12) <<CHECK>>
+  * date_arrivee : TIMESTAMPTZ
+  ..
+  UNIQUE (personne_id, foyer_id)
+  UNIQUE (foyer_id) WHERE role = 'PROPRIETAIRE'
+}
+
+entity invitation {
+  * id : BIGINT <<PK>>
+  --
+  * foyer_id : BIGINT <<FK>>
+  * invite_id : BIGINT <<FK>>
+  * invite_par_id : BIGINT <<FK>>
+  * statut : VARCHAR(10) <<CHECK>>
+  * date_envoi : TIMESTAMPTZ
+  date_reponse : TIMESTAMPTZ
+  ..
+  UNIQUE (foyer_id, invite_id) WHERE statut = 'EN_ATTENTE'
+}
+
+entity rappel {
+  * id : BIGINT <<PK>>
+  --
+  * foyer_id : BIGINT <<FK>>
+  * auteur_id : BIGINT <<FK>>
+  * titre : VARCHAR(100)
+  description : TEXT
+  * date_heure : TIMESTAMPTZ
+  * date_creation : TIMESTAMPTZ
+}
+
+personne ||--o| compte
+personne ||--o{ appartenance
+foyer ||--|{ appartenance
+foyer ||--o{ invitation
+personne ||--o{ invitation : invité
+personne ||--o{ invitation : invité par
+foyer ||--o{ rappel
+personne ||--o{ rappel
+@enduml
