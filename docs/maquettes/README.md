@@ -2,7 +2,7 @@
 
 Étape 10 de la feuille de route. Maquettes des six écrans du client JavaFX, réalisées avant le développement des écrans FXML.
 
-Toile de design (navigable, avec le mode Play) : https://claude.ai/artifact/4BVZ8YBUFJ7TDRAWMzT6cA
+Les images ci-dessous sont la référence pour développer les écrans FXML. La toile de design d'origine (navigable, privée) : https://claude.ai/artifact/4BVZ8YBUFJ7TDRAWMzT6cA
 
 ## Écrans
 
@@ -14,6 +14,26 @@ Toile de design (navigable, avec le mode Play) : https://claude.ai/artifact/4BVZ
 | 4. Détail d'un foyer | F7, F9, F11, F12, F13, F14 : membres avec rôle, enfants et animaux sans compte, actions selon le rôle (RG7, RG9), aperçu des rappels | → Rappels, → Mes foyers |
 | 5. Invitations | F10 : invitations en attente (Accepter / Refuser), historique, alertes d'invitation (RG12, RG13, RG14) | → Mes foyers |
 | 6. Rappels | F15 à F18 : liste par date, formulaire de création, boutons selon les droits (RG19, RG20) | → Détail d'un foyer |
+
+## Aperçu
+
+### 1. Connexion
+![Connexion](1-connexion.png)
+
+### 2. Inscription
+![Inscription](2-inscription.png)
+
+### 3. Mes foyers
+![Mes foyers](3-mes-foyers.png)
+
+### 4. Détail d'un foyer
+![Détail d'un foyer](4-detail-foyer.png)
+
+### 5. Invitations
+![Invitations](5-invitations.png)
+
+### 6. Rappels
+![Rappels](6-rappels.png)
 
 ## Charte
 
