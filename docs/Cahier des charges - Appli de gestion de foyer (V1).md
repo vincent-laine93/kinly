@@ -1,7 +1,5 @@
 # Cahier des charges – Appli de gestion de foyer (V1)
 
-Nov 27, 2026 · @Will
-
 ## 1. Contexte et objectif
 
 L'application permet à chacun, seul, en famille ou en vacances, d'organiser la vie de ses foyers au même endroit. La V1 est une application de bureau Java qui couvre les comptes, les foyers, les membres, les rôles, les invitations et les rappels.
