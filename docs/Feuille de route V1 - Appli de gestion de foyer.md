@@ -23,7 +23,7 @@ Règle pour chaque fonctionnalité de la phase 3 : d'abord l'API avec ses tests,
 
 On ne code rien avant d'avoir fini cette phase. C'est toi qui produis les schémas, je relis et je te challenge.
 
-- [ ] 5\. Diagramme de cas d'utilisation à partir des fonctionnalités F1 à F20.
+- [x] 5\. Diagramme de cas d'utilisation à partir des fonctionnalités F1 à F20.
 - [ ] 6\. Diagramme de classes : comptes, personnes, foyers, appartenances, invitations, rappels. C'est ici qu'on règle la question Membre / Enfant / Animal.
 - [ ] 7\. Choisir la base de données et écrire la justification en quelques lignes (par exemple MySQL ou PostgreSQL).
 - [ ] 8\. Modèle logique des données (tables, clés, contraintes d'unicité pour RG1, RG3, RG14).
