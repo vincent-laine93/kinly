@@ -27,6 +27,7 @@ Ce découpage permettra d'ajouter plus tard une application mobile qui utilisera
 - Java 25 (LTS)
 - Spring Boot 4.2
 - JavaFX 25
+- PostgreSQL (base de données, voir le [choix justifié](docs/conception/choix-base-de-donnees.md))
 - Maven (multi-modules, avec Maven Wrapper)
 
 ## Prérequis
@@ -104,4 +105,4 @@ Le détail des règles est dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [Cahier des charges](docs/Cahier%20des%20charges%20-%20Appli%20de%20gestion%20de%20foyer%20(V1).md)
 - [Feuille de route](docs/Feuille%20de%20route%20V1%20-%20Appli%20de%20gestion%20de%20foyer.md)
-- Conception : [cas d'utilisation](docs/conception/cas-utilisation.md), [diagramme de classes](docs/conception/diagramme-de-classes.md)
+- Conception : [cas d'utilisation](docs/conception/cas-utilisation.md), [diagramme de classes](docs/conception/diagramme-de-classes.md), [choix de la base de données](docs/conception/choix-base-de-donnees.md)
