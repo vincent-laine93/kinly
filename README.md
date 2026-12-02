@@ -104,4 +104,4 @@ Le détail des règles est dans [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [Cahier des charges](docs/Cahier%20des%20charges%20-%20Appli%20de%20gestion%20de%20foyer%20(V1).md)
 - [Feuille de route](docs/Feuille%20de%20route%20V1%20-%20Appli%20de%20gestion%20de%20foyer.md)
-- Conception : [cas d'utilisation](docs/conception/cas-utilisation.md)
+- Conception : [cas d'utilisation](docs/conception/cas-utilisation.md), [diagramme de classes](docs/conception/diagramme-de-classes.md)
