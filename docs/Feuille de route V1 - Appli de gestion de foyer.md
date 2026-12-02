@@ -26,7 +26,7 @@ On ne code rien avant d'avoir fini cette phase. C'est toi qui produis les schém
 - [x] 5\. Diagramme de cas d'utilisation à partir des fonctionnalités F1 à F20.
 - [x] 6\. Diagramme de classes : comptes, personnes, foyers, appartenances, invitations, rappels. C'est ici qu'on règle la question Membre / Enfant / Animal.
 - [x] 7\. Choisir la base de données et écrire la justification en quelques lignes (par exemple MySQL ou PostgreSQL).
-- [ ] 8\. Modèle logique des données (tables, clés, contraintes d'unicité pour RG1, RG3, RG14).
+- [x] 8\. Modèle logique des données (tables, clés, contraintes d'unicité pour RG1, RG3, RG14).
 - [ ] 9\. Contrat de l'API : la liste des routes REST, avec pour chacune la méthode, l'URL, ce qu'elle reçoit, ce qu'elle renvoie et les codes d'erreur (400, 401, 403, 404, 409).
 - [ ] 10\. Maquettes des écrans JavaFX, sur papier ou dans Figma : connexion, inscription, mes foyers, détail d'un foyer, invitations, rappels.
 
