@@ -141,4 +141,4 @@ Ces éléments ne sont volontairement pas développés en V1. Les onglets Calend
 - [ ] Après un refus, peut-on réinviter la même personne ?
 - [ ] Un membre exclu ou parti peut-il être réinvité ?
 - [ ] Que deviennent les rappels d'un membre qui quitte le foyer : supprimés ou conservés ?
-- [ ] Comment représenter utilisateur, enfant et animal sans bloquer le cas d'un enfant qui crée un compte plus tard ? (à traiter à l'étape 2, modélisation)
+- [x] Comment représenter utilisateur, enfant et animal sans bloquer le cas d'un enfant qui crée un compte plus tard ? (à traiter à l'étape 2, modélisation) → Réglé : une Personne possède 0 ou 1 Compte (voir docs/conception/diagramme-de-classes.md).

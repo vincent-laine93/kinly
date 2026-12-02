@@ -1,0 +1,107 @@
+@startuml diagramme-de-classes
+!pragma layout smetana
+title Kinly V1 : diagramme de classes (domaine)
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam class {
+  BackgroundColor #F4F6FB
+  BorderColor #4A5A8A
+}
+hide empty methods
+
+class Personne {
+  - id : Long
+  - prenom : String
+  - nom : String [0..1]
+  - dateNaissance : LocalDate [0..1]
+  - type : TypePersonne
+  + aUnCompte() : boolean
+}
+
+class Compte {
+  - id : Long
+  - email : String {unique}
+  - motDePasseHache : String
+  - codeUtilisateur : String {unique}
+  - dateCreation : LocalDateTime
+}
+
+class Foyer {
+  - id : Long
+  - nom : String
+  - dateCreation : LocalDateTime
+}
+
+class Appartenance {
+  - id : Long
+  - role : Role [0..1]
+  - dateArrivee : LocalDateTime
+}
+
+class Invitation {
+  - id : Long
+  - statut : StatutInvitation
+  - dateEnvoi : LocalDateTime
+  - dateReponse : LocalDateTime [0..1]
+  + accepter() : void
+  + refuser() : void
+}
+
+class Rappel {
+  - id : Long
+  - titre : String
+  - description : String [0..1]
+  - dateHeure : LocalDateTime
+  - dateCreation : LocalDateTime
+}
+
+enum TypePersonne {
+  ADULTE
+  ENFANT
+  ANIMAL
+}
+
+enum Role {
+  PROPRIETAIRE
+  GESTIONNAIRE
+  MEMBRE
+  + peutInviter() : boolean
+  + peutGererMembresSansCompte() : boolean
+  + peutModifierTousLesRappels() : boolean
+  + peutNommerGestionnaire() : boolean
+}
+
+enum StatutInvitation {
+  EN_ATTENTE
+  ACCEPTEE
+  REFUSEE
+}
+
+Personne "1" *-- "0..1" Compte : possède >
+Personne "1" -- "0..*" Appartenance
+Foyer "1" -- "1..*" Appartenance : contient >
+
+Foyer "1" -- "0..*" Invitation : concerne <
+Invitation "0..*" -- "1" Personne : invité >
+Invitation "0..*" -- "1" Personne : invitéPar >
+
+Foyer "1" *-- "0..*" Rappel
+Rappel "0..*" -- "1" Personne : auteur >
+
+Personne ..> TypePersonne
+Appartenance ..> Role
+Invitation ..> StatutInvitation
+
+note right of Appartenance
+  Le rôle est porté par l'appartenance,
+  pas par la personne (RG11).
+  role vide <=> personne sans compte (RG10).
+  Une seule appartenance par (personne, foyer).
+  Un seul PROPRIETAIRE par foyer (RG6).
+end note
+
+note bottom of Invitation
+  Une seule invitation EN_ATTENTE
+  par (foyer, invité) (RG14).
+end note
+@enduml
